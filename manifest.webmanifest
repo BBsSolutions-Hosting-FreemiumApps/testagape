@@ -1,0 +1,13 @@
+{
+  "name": "Agape — Acupunctuur Amsterdam",
+  "short_name": "Agape",
+  "description": "Acupunctuur & holistische zorg in Amsterdam",
+  "start_url": "/testagape/",
+  "scope": "/testagape/",
+  "display": "standalone",
+  "background_color": "#0c0a08",
+  "theme_color": "#0c0a08",
+  "icons": [
+    { "src": "/testagape/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
