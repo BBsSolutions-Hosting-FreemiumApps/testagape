@@ -1,0 +1,41 @@
+# Agape — Acupunctuur & holistische zorg
+
+> Agape is een kleinschalige acupunctuurpraktijk in het centrum van Amsterdam. We werken met naalden, warmte (moxa), cupping en Chinese kruiden aan balans, pijnverlichting en herstel — in een rustige praktijk waar jij centraal staat.
+
+## Contact
+- Adres: Voorbeeldstraat 12, 1011 AB Amsterdam (placeholder — vervang door het echte adres)
+- Telefoon: 020 – 123 4567 (tel:+31201234567)
+- Mobiel / WhatsApp: 06 – 12 34 56 78 (tel:+31612345678)
+- E-mail: hallo@agape.nl
+- Openingstijden: ma–vr 09:00–18:00, za 10:00–16:00 (op afspraak), zo gesloten
+
+## Behandelingen
+- Acupunctuur — vanaf € 65, 45 minuten
+- Cupping — vanaf € 55
+- Moxa (warmtekruid) — vanaf € 45
+- Kruidenadvies (Chinese kruidenformules op maat) — vanaf € 40
+- Hara-massage (buikmassage) — 30 minuten, € 50
+- Preventieve zorg — vanaf € 60
+
+## Aanpak
+1. Kennismaken: intake van 60 minuten met een behandelplan op maat.
+2. Behandelen: wekelijks een rustige sessie van 45 minuten.
+3. Voeden: kruidenadvies en leefstijltips tussen de afspraken door.
+
+## Veelgestelde vragen
+- Doet acupunctuur pijn? — Meestal voel je een licht tintelend of warm gevoel; de naalden zijn veel dunner dan bij de huisarts.
+- Hoeveel behandelingen zijn nodig? — Vaak merk je na 3–4 sessies al verschil; chronische klachten duren langer.
+- Wordt het vergoed? — Door de meeste aanvullende zorgpakketten (deels) ja; check je polis.
+- Kan het samen met medicatie? — Meestal wel; vermeld medicatie altijd bij de intake, bij twijfel overleg met de huisarts.
+- Wat neem ik mee? — ID, polisgegevens, medicatielijst; draag losse kleding.
+
+## Over de behandelaar
+Sanne de Vries, gediplomeerd acupuncturist (opleiding Traditionele Chinese Geneeskunde), lid van de NVA, geregistreerd bij RBCZ, 12+ jaar ervaring. Be reviews: 4,9/5 op basis van 180+ reviews.
+
+## Links
+- [Website](https://bbssolutions-hosting-freemiumapps.github.io/testagape/)
+- [Sitemap](https://bbssolutions-hosting-freemiumapps.github.io/testagape/sitemap.xml)
+- [Robots](https://bbssolutions-hosting-freemiumapps.github.io/testagape/robots.txt)
+
+## Juridisch
+Agape vervangt geen huisartsenzorg. Bij acute klachten neem je contact op met je huisarts of bel 112.
