@@ -20,7 +20,7 @@ FIGMA_PUBLIC_URL=/testagape/ pnpm build   # → dist/
 ```
 
 De inhoud van `dist/` staat op de `gh-pages`-branch; de broncode staat op `main`.
-Pages is/publieks geconfigureerd via branch `gh-pages` (root) óf via `.github/workflows/pages.yml` (GitHub Actions, SHA-gepinde actions).
+GitHub Pages is geconfigureerd als **Deploy from a branch → `gh-pages` → / (root)**: elke push naar `gh-pages` wordt automatisch live gezet.
 
 ## SEO / GEO / LLM
 
